@@ -1,0 +1,11 @@
+# Python 3.11 (original study); revision reruns used Python 3.13 and scikit-learn 1.9.1.
+# Replace this file with the output of `pip freeze` from the environment used for the paper,
+# so that every package is pinned to its exact version.
+numpy
+pandas
+scipy
+scikit-learn==1.9.1
+xgboost
+lightgbm
+statsmodels
+matplotlib
