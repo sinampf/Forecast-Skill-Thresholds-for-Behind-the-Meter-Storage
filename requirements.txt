@@ -1,11 +1,26 @@
-# Python 3.11 (original study); revision reruns used Python 3.13 and scikit-learn 1.9.1.
-# Replace this file with the output of `pip freeze` from the environment used for the paper,
-# so that every package is pinned to its exact version.
+# Environment of the reported results
+# ------------------------------------
+# All results in the paper were produced on Kaggle, Docker image version 31429
+# ("pin to original environment"), which fixes the version of every package below.
+# Versions recorded by the run itself:
+#   Python  3.12.13
+#   SciPy   1.16.3   (HiGHS called in-process)
+#   PyTorch 2.10.0+cpu (optional; enables the LSTM row of the forecaster panel)
+# The revision analyses in revision/ were rerun with Python 3.13 and scikit-learn 1.9.1
+# (Supplementary Material, Section S0).
+#
+# To reproduce outside Kaggle, install the packages below in a Python 3.12 environment.
+scipy==1.16.3
 numpy
 pandas
-scipy
-scikit-learn==1.9.1
+scikit-learn
 xgboost
 lightgbm
 statsmodels
 matplotlib
+seaborn
+joblib
+pulp
+numpy-financial
+# optional:
+# torch==2.10.0
